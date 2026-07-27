@@ -1,0 +1,4 @@
+config ZMK_BEHAVIOR_JP
+    bool "US-layout key press behavior for a Japanese-layout host"
+    depends on !ZMK_SPLIT || ZMK_SPLIT_ROLE_CENTRAL
+    default y

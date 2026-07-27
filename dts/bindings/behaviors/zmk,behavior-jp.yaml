@@ -1,0 +1,5 @@
+description: US-layout key press behavior for a Japanese-layout host
+
+compatible: "zmk,behavior-jp"
+
+include: one_param.yaml

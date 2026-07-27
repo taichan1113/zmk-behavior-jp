@@ -1,0 +1,18 @@
+/ {
+    behaviors {
+        kp_raw: key_press_raw {
+            compatible = "zmk,behavior-key-press";
+            #binding-cells = <1>;
+            display-name = "Raw Key Press";
+        };
+    };
+};
+
+/*
+ * Replace ZMK's standard key-press implementation. Behaviors such as &mt,
+ * &sk and hold-tap instances which refer to &kp inherit the conversion too.
+ */
+&kp {
+    compatible = "zmk,behavior-jp";
+    display-name = "Key Press";
+};
